@@ -9,12 +9,12 @@
 // this browser). Everything except sign-in and sync works without Firebase.
 // ─────────────────────────────────────────────────────────────────────────────
 export const firebaseConfig = {
-  apiKey: 'PASTE_YOUR_API_KEY',
-  authDomain: 'your-project.firebaseapp.com',
-  projectId: 'your-project',
-  storageBucket: 'your-project.appspot.com',
-  messagingSenderId: '000000000000',
-  appId: '1:000000000000:web:0000000000000000',
+  apiKey: "AIzaSyC4C-fwsAkXUokTp7ePep1wtUDnfa9TH1w",
+  authDomain: "keel-471a7.firebaseapp.com",
+  projectId: "keel-471a7",
+  storageBucket: "keel-471a7.firebasestorage.app",
+  messagingSenderId: "424557618120",
+  appId: "1:424557618120:web:9848710db9b416f6b796fd"
 };
 
 // Which sign-in buttons to show. Enable the matching providers in
